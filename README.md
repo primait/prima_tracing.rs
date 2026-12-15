@@ -1,3 +1,9 @@
+> **This library has moved.** Development continues at
+> [primait/prima-tracing-rs](https://github.com/primait/prima-tracing-rs), and
+> new releases are published to Prima's `developer-platform-crates`
+> Artifactory registry. Please migrate from crates.io. See the
+> [migration announcement](https://prima.slack.com/archives/C010MP6FATE/p1796902356594489).
+
 <h1 align="center">prima_tracing.rs</h1>
 <div align="center">
  <strong>
@@ -9,11 +15,36 @@
 
 ## Installation
 
-Install from [crates.io](https://crates.io/crates/prima-tracing)
+Use the [new library's installation instructions](https://github.com/primait/prima-tracing-rs#installation)
+and the [local token guide](https://backstage.helloprima.com/docs/default/Component/alexandria/operational-guides/developer-experience/artifactory-local-development-token/).
+Replace the crates.io dependency with the Artifactory package, for example:
 
 ```toml
-prima-tracing = "0.11"
+prima-tracing = { version = "2.0.0", registry = "developer-platform-crates" }
 ```
+
+The Rust import remains `prima_tracing`. Preserve dependency features and other
+options, and check the new library for newer published versions and compatibility
+changes. Update the lockfile and configure registry credentials for CI,
+deployment builds, and local development. Follow the
+[Dependabot guide](https://backstage.helloprima.com/docs/default/Component/alexandria/operational-guides/developer-experience/github/dependabot-configuration/)
+for its separate authentication requirements. Check transitive dependencies for
+both registry sources and run the relevant tests.
+
+### Optional prompt for a coding assistant
+
+```text
+Migrate this project from crates.io prima-tracing to prima-tracing from the
+developer-platform-crates Artifactory registry. Use the installation guide at
+https://github.com/primait/prima-tracing-rs#installation and the Prima local
+token and Dependabot guides linked from the old README. Preserve Rust imports,
+dependency features, and behavior; check versions, transitive dependencies,
+lockfiles, CI, deployment builds, and local setup. Never commit real tokens.
+Run relevant checks and report anything you cannot verify.
+```
+
+The following features and examples describe this legacy version; check the
+[new library](https://github.com/primait/prima-tracing-rs) for current behavior.
 
 ### Cargo features
 
