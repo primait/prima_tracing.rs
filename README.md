@@ -1,8 +1,11 @@
-> **This library has moved.** Development continues at
-> [primait/prima-tracing-rs](https://github.com/primait/prima-tracing-rs), and
-> new releases are published to Prima's `developer-platform-crates`
-> Artifactory registry. Please migrate from crates.io. See the
-> [migration announcement](https://prima.slack.com/archives/C010MP6FATE/p1796902356594489).
+# ⚠️ This library has moved
+
+**Development continues at [primait/prima-tracing-rs](https://github.com/primait/prima-tracing-rs).**
+New releases are published to Prima's internal `developer-platform-crates`
+Artifactory registry. Please migrate from crates.io.
+
+**[Follow the migration instructions](#installation)** |
+[Migration announcement](https://prima.slack.com/archives/C010MP6FATE/p1796902356594489)
 
 <h1 align="center">prima_tracing.rs</h1>
 <div align="center">
