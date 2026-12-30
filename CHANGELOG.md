@@ -6,6 +6,18 @@ and this project adheres to
 
 ## [Unreleased]
 
+## [2.0.1](https://github.com/primait/prima_tracing.rs/compare/v2.0.0...v2.0.1) - 2026-12-30
+
+### Other
+
+- make migration notice more prominent ([#207](https://github.com/primait/prima_tracing.rs/pull/207))
+- *(deps-github-actions)* bump release-plz/action ([#204](https://github.com/primait/prima_tracing.rs/pull/204))
+- point users to migrated Tracing library ([#206](https://github.com/primait/prima_tracing.rs/pull/206))
+- *(deps-github-actions)* bump the github-actions-non-major group with 2 updates ([#203](https://github.com/primait/prima_tracing.rs/pull/203))
+- *(deps-cargo)* update prima_bridge requirement from 0.31 to 0.32 ([#200](https://github.com/primait/prima_tracing.rs/pull/200))
+- *(deps-github-actions)* bump the github-actions-non-major group across 1 directory with 2 updates ([#194](https://github.com/primait/prima_tracing.rs/pull/194))
+- Update public ECR image references ([#201](https://github.com/primait/prima_tracing.rs/pull/201))
+
 ## [2.0.0](https://github.com/primait/prima_tracing.rs/compare/v1.0.0...v2.0.0) - 2026-10-08
 
 ### Other
